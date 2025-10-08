@@ -1,27 +1,51 @@
-🎯 Kaban Task Manager - Frontend
-<div align="center">
-https://img.shields.io/badge/React-18.2.0-blue?style=for-the-badge&logo=react
-https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript
-https://img.shields.io/badge/Vite-4.4.5-purple?style=for-the-badge&logo=vite
-https://img.shields.io/badge/Tailwind-3.3.3-cyan?style=for-the-badge&logo=tailwindcss
+# 🎯 Kaban Task Manager - Frontend
+
+<div align="left">
+
+![React](https://img.shields.io/badge/React-18.2.0-blue?style=for-the-badge&logo=react)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript)
+![Vite](https://img.shields.io/badge/Vite-4.4.5-purple?style=for-the-badge&logo=vite)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-3.3.3-cyan?style=for-the-badge&logo=tailwindcss)
+![ReactDnD](https://img.shields.io/badge/react--dnd-drag%20%26%20drop-orange?style=for-the-badge&logo=react)
 
 </div>
-📖 Descripción
-Kaban Task Manager es una aplicación frontend moderna para gestión de tareas utilizando la metodología Kanban. Desarrollada con React.js, ofrece una interfaz intuitiva para organizar y visualizar el flujo de trabajo de manera eficiente.
 
-✨ Características
-🎯 Sistema Kanban - Organiza tareas en columnas (Pendiente, En Progreso, Completado)
+---
 
-🖱️ Drag & Drop - Arrastra y suelta tareas entre columnas
+## 📖 Descripción
 
-📱 Responsive Design - Funciona en desktop y móviles
+**Kaban Task Manager** es una aplicación **frontend moderna** para la gestión visual de tareas basada en la metodología **Kanban**.  
+Desarrollada con **React.js**, **Vite** y **TailwindCSS**, permite organizar y mover tareas entre columnas de forma ágil e intuitiva gracias a **React DnD**.
 
-🎨 UI Moderna - Diseño limpio con Tailwind CSS
+La interfaz ofrece una experiencia fluida, rápida y adaptable a cualquier dispositivo, conectándose fácilmente con una API RESTful externa para manejar datos de tableros, tarjetas y tareas.
 
-⚡ Rápido - Desarrollado con Vite para máxima velocidad
+---
 
-🚀 Instalación
-bash
+## ✨ Características
+
+### 🎯 Sistema Kanban  
+Organiza las tareas en columnas representando estados del flujo de trabajo:
+- Pendiente 🕐  
+- En progreso ⚙️  
+- Completado ✅  
+
+### 🖱️ Drag & Drop  
+Arrastra y suelta las tarjetas entre columnas gracias a **React DnD**, manteniendo la posición y el estado sincronizado.
+
+### 📱 Diseño Responsivo  
+Optimizado para **desktop, tablets y móviles** mediante **TailwindCSS**.
+
+### 🎨 Interfaz Moderna  
+UI limpia, minimalista y centrada en la productividad.
+
+### ⚡ Rápido y Ligero  
+Construido con **Vite**, garantizando recarga instantánea y un rendimiento sobresaliente.
+
+---
+
+## 🚀 Instalación
+
+```bash
 # Clonar el repositorio
 git clone https://github.com/Denys96/Kaban-api.git
 
@@ -31,58 +55,28 @@ cd Kaban-api
 # Instalar dependencias
 npm install
 
-# Ejecutar en desarrollo
+# Ejecutar en modo desarrollo
 npm run dev
-🛠️ Scripts Disponibles
-bash
-npm run dev      # Servidor de desarrollo
-npm run build    # Build para producción
-npm run preview  # Preview del build
-npm run lint     # Análisis de código
-🏗️ Tecnologías Utilizadas
-React.js - Biblioteca principal
 
-Vite - Tooling de desarrollo
 
-Tailwind CSS - Estilos
+## 🧩 Tecnologías Utilizadas
 
-React Beautiful DnD - Drag and drop
+⚛️ React.js – Biblioteca principal
 
-React Icons - Iconografía
+🚀 Vite – Entorno de desarrollo rápido
 
-📁 Estructura del Proyecto
-text
+🎨 Tailwind CSS – Framework de estilos moderno
+
+🎯 React DnD – Drag & Drop interactivo
+
+💎 React Icons – Iconografía
+
+🧠 Context API / Hooks – Manejo del estado y lógica reutilizable
+
+
+## 📁 Estructura del Proyecto
 src/
 ├── components/     # Componentes reutilizables
-├── contexts/       # Estado global
 ├── hooks/          # Custom hooks
-├── utils/          # Funciones helper
-└── styles/         # Estilos globales
-🎯 Funcionalidades Principales
-Gestión de Tareas
-✅ Crear nuevas tareas
-
-✏️ Editar tareas existentes
-
-🗑️ Eliminar tareas
-
-📋 Organizar en columnas Kanban
-
-Interfaz de Usuario
-🖱️ Arrastrar y soltar intuitivo
-
-📱 Diseño adaptable
-
-🎯 Navegación fluida
-
-💫 Animaciones suaves
-
-🔌 Uso
-La aplicación está lista para conectar con un backend API que proporcione:
-
-Endpoints CRUD para tareas
-
-Gestión de estados Kanban
-
-Persistencia de datos
-
+├── services/       # Funciones de servicio y consumo de la api
+└── utils/          # Estilos globales
