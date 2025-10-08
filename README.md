@@ -60,11 +60,12 @@ Construido con **Vite**, garantizando recarga instantánea y un rendimiento sobr
 ---
 
 ## 📁 Estructura del Proyecto
+
 src/
-├── components/     # Componentes reutilizables
-├── hooks/          # Custom hooks
-├── services/       # Funciones de servicio y consumo de la api
-└── utils/          # Estilos globales
+├── components/     Componentes reutilizables
+├── hooks/          Custom hooks
+├── services/       Funciones de servicio y consumo de la api
+└── utils/          Estilos globales
 ---
 
 ## 🚀 Instalación
