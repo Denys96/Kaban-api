@@ -61,6 +61,7 @@ Construido con **Vite**, garantizando recarga instantánea y un rendimiento sobr
 
 ## 📁 Estructura del Proyecto
 
+```text
 src/
 ├── components/     Componentes reutilizables
 ├── hooks/          Custom hooks
