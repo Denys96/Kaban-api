@@ -66,6 +66,7 @@ src/
 ├── hooks/          Custom hooks
 ├── services/       Funciones de servicio y consumo de la api
 └── utils/          Estilos globales
+
 ---
 
 ## 🚀 Instalación
