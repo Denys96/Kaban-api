@@ -1,6 +1,6 @@
 # 🎯 Kaban Task Manager - Frontend
 
-<div align="left">
+<div align="center">
 
 ![React](https://img.shields.io/badge/React-18.2.0-blue?style=for-the-badge&logo=react)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript)
