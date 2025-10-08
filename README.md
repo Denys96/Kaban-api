@@ -58,6 +58,7 @@ npm install
 # Ejecutar en modo desarrollo
 npm run dev
 
+---
 
 ## 🧩 Tecnologías Utilizadas
 
