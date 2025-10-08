@@ -67,7 +67,7 @@ src/
 ├── hooks/          Custom hooks
 ├── services/       Funciones de servicio y consumo de la api
 └── utils/          Estilos globales
-
+```
 ---
 
 ## 🚀 Instalación
@@ -84,5 +84,17 @@ npm install
 
 # Ejecutar en modo desarrollo
 npm run dev
+```
+---
 
+## 💡 Uso
 
+La aplicación se conecta automáticamente con la API de backend para gestionar:
+
+📋 Tableros
+
+🗂️ Tarjetas
+
+✅ Tareas
+
+Permite moverlas fácilmente entre columnas mediante drag & drop, reflejando el flujo de trabajo real de un entorno Kanban.
