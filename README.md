@@ -43,6 +43,30 @@ Construido con **Vite**, garantizando recarga instantánea y un rendimiento sobr
 
 ---
 
+## 🧩 Tecnologías Utilizadas
+
+⚛️ React.js – Biblioteca principal
+
+🚀 Vite – Entorno de desarrollo rápido
+
+🎨 Tailwind CSS – Framework de estilos moderno
+
+🎯 React DnD – Drag & Drop interactivo
+
+💎 React Icons – Iconografía
+
+🧠 Context API / Hooks – Manejo del estado y lógica reutilizable
+
+---
+
+## 📁 Estructura del Proyecto
+src/
+├── components/     # Componentes reutilizables
+├── hooks/          # Custom hooks
+├── services/       # Funciones de servicio y consumo de la api
+└── utils/          # Estilos globales
+---
+
 ## 🚀 Instalación
 
 ```bash
@@ -58,26 +82,4 @@ npm install
 # Ejecutar en modo desarrollo
 npm run dev
 
----
 
-## 🧩 Tecnologías Utilizadas
-
-⚛️ React.js – Biblioteca principal
-
-🚀 Vite – Entorno de desarrollo rápido
-
-🎨 Tailwind CSS – Framework de estilos moderno
-
-🎯 React DnD – Drag & Drop interactivo
-
-💎 React Icons – Iconografía
-
-🧠 Context API / Hooks – Manejo del estado y lógica reutilizable
-
-
-## 📁 Estructura del Proyecto
-src/
-├── components/     # Componentes reutilizables
-├── hooks/          # Custom hooks
-├── services/       # Funciones de servicio y consumo de la api
-└── utils/          # Estilos globales
